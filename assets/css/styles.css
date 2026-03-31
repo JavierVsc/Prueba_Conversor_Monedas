@@ -1,0 +1,68 @@
+body {
+  min-height: 100vh;
+  background-color: #f4efe6;
+  color: #1f1f1f;
+}
+
+.titulo-principal {
+  color: #1f3b2d;
+}
+
+.linea-titulo {
+  border: 0;
+  height: 2px;
+  background-color: #355e4c;
+  opacity: 1;
+}
+
+.tarjeta-conversor {
+  max-width: 430px;
+  background-color: #e8dfd1;
+  border: 1px solid #b7aa95;
+  border-radius: 14px;
+}
+
+.subtitulo-conversor {
+  color: #1f3b2d;
+}
+
+.tarjeta-conversor .form-control,
+.tarjeta-conversor .form-select {
+  border-radius: 10px;
+  border: 1px solid #8e9c92;
+}
+
+.tarjeta-conversor .form-control:focus,
+.tarjeta-conversor .form-select:focus {
+  border-color: #355e4c;
+  box-shadow: 0 0 0 0.2rem rgba(53, 94, 76, 0.2);
+}
+
+.btn-convertir {
+  background-color: #1f3b2d;
+  color: #ffffff;
+  border: none;
+}
+
+.btn-convertir:hover {
+  background-color: #2c5340;
+  color: #ffffff;
+}
+
+.resultado-texto {
+  color: #1f1f1f;
+}
+
+.estado-grafico {
+  color: #355e4c;
+  min-height: 24px;
+}
+
+.grafico-contenedor {
+  background-color: #fffaf2;
+  border: 1px solid #d6c9b8;
+}
+
+canvas {
+  max-height: 420px;
+}
